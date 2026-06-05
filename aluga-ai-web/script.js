@@ -2,9 +2,8 @@ function iniciarMenuResponsivo() {
   var botaoMenu = document.getElementById("menu-toggle");
   var listaMenu = document.querySelector(".listaCabecalho");
 
-  if (!botaoMenu || !listaMenu) return; // só existe no index.html
+  if (!botaoMenu || !listaMenu) return;
 
-  // Evento: clique no botão abre/fecha o menu
   botaoMenu.addEventListener("click", function () {
     listaMenu.classList.toggle("menu-aberto");
   });
