@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/indexstyle.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+    <link rel="icon" href="imagens/iconAlugaai.png">
+    <script src="https://kit.fontawesome.com/335a304b0d.js" crossorigin="anonymous"></script>
+    <title>Aluga aí</title>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html">
+            <img src="imagens/logoAlugaai.png" alt="logoalugaai" class="imglogoindex">
+        </a>
+
+        <div class="input-container">
+            <input placeholder='Buscar "produto"'>
+            <button class="input-buscar">
+                <i class="fa-solid fa-magnifying-glass fa-flip-horizontal"></i>
+            </button>
+        </div>
+
+        <button id="menu-toggle" class="btn-hamburger">☰</button>
+
+        <ul class="listaCabecalho">
+            <li><i class="fa-solid fa-user"></i><a href="TelaLogin.html">Entrar</a></li>
+            <li><i class="fa-solid fa-right-to-bracket"></i><a href="TelaCadastro.html">Cadastre-se</a></li>
+            <li><i class="fa-solid fa-basket-shopping"></i><a href="AvisoLogin.html">Meus anúncios</a></li>
+            <li><i class="fa-solid fa-heart"></i><a href="AvisoLogin.html">Favoritos</a></li>
+        </ul>
+
+        <button id="btn-tema">🌙 Modo Escuro</button>
+    </header>
+
+    <main>
+        <section class="anuncio">
+            <article class="lado-esquerdo">
+                <h1>Alugue o que quiser, quando quiser</h1>
+                <h2>Encontre o que precisa, de forma rápida e fácil.</h2>
+                <button class="btn-anunciar"><a href="AvisoLogin.html">ANUNCIAR</a></button>
+            </article>
+
+            <article class="lado-direito">
+                <div class="carrossel-imgs">
+                    <img src="imagens/retroescavadeira.png" class="card card1">
+                    <img src="imagens/furadeira.png"        class="card card2">
+                    <img src="imagens/bicicleta.png"        class="card card3">
+                    <img src="imagens/motoserra.png"        class="card card4">
+                </div>
+            </article>
+        </section>
+
+        <section class="barra-filtros">
+            <div class="filtros-wrapper">
+                <button class="botao-filtro filtro-ativo" data-categoria="todos">🔍 Todos</button>
+                <button class="botao-filtro" data-categoria="construcao">🔨 Construção</button>
+                <button class="botao-filtro" data-categoria="festas">🎉 Festas</button>
+                <button class="botao-filtro" data-categoria="eletronicos">💡 Eletrônicos</button>
+                <button class="botao-filtro" data-categoria="transporte">🚛 Transporte</button>
+                <button class="botao-filtro" data-categoria="saude">🏥 Saúde</button>
+                <button class="botao-filtro" data-categoria="limpeza">🧹 Limpeza</button>
+            </div>
+            <p id="contador-produtos" class="contador-texto">Carregando...</p>
+        </section>
+
+        <p id="aviso-sem-produto" style="display:none; text-align:center; font-size:20px; padding:30px;">
+            😕 Nenhum produto encontrado. Tente outro termo.
+        </p>
+
+        <section class="sessao-produtos">
+
+            <div class="conteudop produto1">
+                <div class="imagem-produto">
+                    <img src="imagens/macaco_hidraulico.jpeg" alt="Macaco Hidráulico">
+                </div>
+                <div class="info-produto">
+                    <h1>Macaco Hidráulico</h1>
+                    <h2>R$ 50 / dia</h2>
+                    <p>Patos - PB</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto2">
+                <div class="imagem-produto">
+                    <img src="imagens/betoneira.jpeg" alt="Betoneira">
+                </div>
+                <div class="info-produto">
+                    <h1>Betoneira</h1>
+                    <h2>R$ 80 / dia</h2>
+                    <p>Campina Grande - PB</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto3">
+                <div class="imagem-produto">
+                    <img src="imagens/kit festa.jpeg" alt="Kit de Festa">
+                </div>
+                <div class="info-produto">
+                    <h1>Kit Festa</h1>
+                    <h2>R$ 120 / dia</h2>
+                    <p>João Pessoa - PB</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto4">
+                <div class="imagem-produto">
+                    <img src="imagens/tenda.jpeg" alt="Tenda">
+                </div>
+                <div class="info-produto">
+                    <h1>Tenda</h1>
+                    <h2>R$ 70 / dia</h2>
+                    <p>João Pessoa - PB</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto5">
+                <div class="imagem-produto">
+                    <img src="imagens/maca_hospitalar.jpeg" alt="Maca Hospitalar">
+                </div>
+                <div class="info-produto">
+                    <h1>Maca Hospitalar</h1>
+                    <h2>R$ 30 / dia</h2>
+                    <p>Coremas - PB</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto19">
+                <div class="imagem-produto">
+                    <img src="imagens/lavadora_pressao.webp" alt="Lavadora de Pressão">
+                </div>
+                <div class="info-produto">
+                    <h1>Lavadora de Pressão</h1>
+                    <h2>R$ 45 / dia</h2>
+                    <p>Recife - PE</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto20">
+                <div class="imagem-produto">
+                    <img src="imagens/freezer.jpg" alt="Freezer">
+                </div>
+                <div class="info-produto">
+                    <h1>Freezer</h1>
+                    <h2>R$ 90 / dia</h2>
+                    <p>Campina Grande - PB</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto21">
+                <div class="imagem-produto">
+                    <img src="imagens/telescopio.webp" alt="Telescópio">
+                </div>
+                <div class="info-produto">
+                    <h1>Telescópio</h1>
+                    <h2>R$ 70 / dia</h2>
+                    <p>Brasília - DF</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto22">
+                <div class="imagem-produto">
+                    <img src="imagens/mesa_som.webp" alt="Mesa de Som">
+                </div>
+                <div class="info-produto">
+                    <h1>Mesa de Som</h1>
+                    <h2>R$ 85 / dia</h2>
+                    <p>Maceió - AL</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto23">
+                <div class="imagem-produto">
+                    <img src="imagens/camera_profissional.webp" alt="Câmera Profissional">
+                </div>
+                <div class="info-produto">
+                    <h1>Câmera Profissional</h1>
+                    <h2>R$ 120 / dia</h2>
+                    <p>Fortaleza - CE</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto24">
+                <div class="imagem-produto">
+                    <img src="imagens/karaoke.webp" alt="Karaokê">
+                </div>
+                <div class="info-produto">
+                    <h1>Karaokê</h1>
+                    <h2>R$ 60 / dia</h2>
+                    <p>Aracaju - SE</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto25">
+                <div class="imagem-produto">
+                    <img src="imagens/reboque.webp" alt="Reboque">
+                </div>
+                <div class="info-produto">
+                    <h1>Reboque</h1>
+                    <h2>R$ 95 / dia</h2>
+                    <p>Teresina - PI</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto26">
+                <div class="imagem-produto">
+                    <img src="imagens/ventilador_industrial.webp" alt="Ventilador Industrial">
+                </div>
+                <div class="info-produto">
+                    <h1>Ventilador Industrial</h1>
+                    <h2>R$ 50 / dia</h2>
+                    <p>Salvador - BA</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto27">
+                <div class="imagem-produto">
+                    <img src="imagens/cadeira_evento.webp" alt="Cadeiras para Evento">
+                </div>
+                <div class="info-produto">
+                    <h1>Cadeiras para Evento</h1>
+                    <h2>R$ 30 / dia</h2>
+                    <p>Olinda - PE</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="conteudop produto28">
+                <div class="imagem-produto">
+                    <img src="imagens/refletor_led.webp" alt="Refletor LED">
+                </div>
+                <div class="info-produto">
+                    <h1>Kit Refletor LED</h1>
+                    <h2>R$ 25 / dia</h2>
+                    <p>Caruaru - PE</p>
+                </div>
+                <div class="acoes-card">
+                    <button class="btn-favorito" title="Adicionar aos favoritos">🤍</button>
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="modal-produto" class="modal-overlay" style="display:none;">
+        <div class="modal-caixa">
+            <button id="modal-fechar" class="modal-fechar">✕</button>
+            <img id="modal-imagem" src="" alt="" class="modal-img">
+            <h2 id="modal-nome"></h2>
+            <p id="modal-preco" class="modal-preco"></p>
+            <p id="modal-local" class="modal-local"></p>
+            <a href="AvisoLogin.html">
+                <button class="modal-btn-alugar">Alugar agora</button>
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Aluga Aí — Marketplace de Aluguel de Produtos</p>
+        <p>Projeto Acadêmico | <a href="TelaCadastro.html">Cadastre-se</a> · <a href="TelaLogin.html">Login</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

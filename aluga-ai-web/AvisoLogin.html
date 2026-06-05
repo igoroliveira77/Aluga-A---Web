@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="imagens/iconAlugaai.png">
+    <link rel="stylesheet" href="css/pagesstyle.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+    <title>Faça login - Aluga Aí</title>
+    <style>
+        .aviso-container {
+            background-color: white;
+            width: 420px;
+            padding: 50px;
+            margin: 50px;
+            border-radius: 20px;
+            box-shadow: 0 8px 24px rgba(31, 43, 61, 0.15);
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        .aviso-container img {
+            width: 220px;
+            margin-bottom: 20px;
+        }
+        .aviso-container h1 {
+            font-size: 20px;
+            color: #1F2B3D;
+            margin-bottom: 10px;
+        }
+        .aviso-container p {
+            font-size: 15px;
+            color: #6B7280;
+            margin-bottom: 25px;
+        }
+        .aviso-icone {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+        .btn-aviso {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 12px;
+            background-color: #FF6B00;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s;
+            box-sizing: border-box;
+        }
+        .btn-aviso:hover { background-color: #e55f00; transform: scale(1.02); }
+        .btn-aviso.secundario { background-color: #1F2B3D; }
+        .btn-aviso.secundario:hover { background-color: #FF6B00; }
+        .btn-aviso.terciario {
+            background-color: transparent;
+            color: #1F2B3D;
+            border: 2px solid #1F2B3D;
+        }
+        .btn-aviso.terciario:hover { background-color: #EAF4F2; }
+    </style>
+</head>
+<body>
+    <div class="aviso-container">
+        <img src="imagens/logoAlugaai.png" alt="Logo Aluga Aí">
+        <div class="aviso-icone">🔒</div>
+        <h1>Você precisa estar logado</h1>
+        <p>Para acessar produtos, pedidos ou favoritos, faça login na sua conta primeiro.</p>
+
+        <a href="TelaLogin.html" class="btn-aviso">Fazer Login</a>
+        <a href="TelaCadastro.html" class="btn-aviso secundario">Criar uma conta</a>
+        <a href="index.html" class="btn-aviso terciario">Voltar à página inicial</a>
+    </div>
+</body>
+</html>

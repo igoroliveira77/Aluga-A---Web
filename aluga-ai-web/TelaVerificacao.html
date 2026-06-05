@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificação - Aluga Aí</title>
+    <link rel="stylesheet" href="css/pagesstyle.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+    <link rel="icon" href="imagens/iconAlugaai.png">
+</head>
+<body>
+    <div class="verificacao-container">
+        <img src="imagens/logoAlugaai.png" alt="logo" class="logo-verificacao">
+        <h2>Insira o código enviado por SMS</h2>
+        <p style="color:#6B7280; font-size:14px; margin-bottom:16px;">
+            Digite o código de 6 dígitos para confirmar seu cadastro.
+        </p>
+
+        <p id="mensagem-verificacao" class="mensagem" style="display:none;"></p>
+
+        <form id="form-verificacao">
+            <input type="text" id="codigo" maxlength="6" required
+                   placeholder="000000"
+                   style="text-align:center; font-size:28px; letter-spacing:10px;">
+
+            <button type="submit" class="botao-confirmar">Confirmar código</button>
+        </form>
+
+        <a href="TelaCadastro.html">
+            <button class="botao-confirmar" style="margin-top:10px; background:#6B7280;">
+                Voltar ao cadastro
+            </button>
+        </a>
+    </div>
+
+    <script>
+        document.getElementById("form-verificacao").addEventListener("submit", function(evento) {
+            evento.preventDefault();
+
+            var codigo = document.getElementById("codigo").value.trim();
+            var mensagemEl = document.getElementById("mensagem-verificacao");
+
+            if (codigo.length < 6 || isNaN(codigo)) {
+                mensagemEl.textContent = "❌ Digite um código válido de 6 números.";
+                mensagemEl.className = "mensagem erro";
+                mensagemEl.style.display = "block";
+                return;
+            }
+
+            mensagemEl.textContent = "✅ Código confirmado! Redirecionando...";
+            mensagemEl.className = "mensagem sucesso";
+            mensagemEl.style.display = "block";
+
+            setTimeout(function() {
+                window.location.href = "index.html";
+            }, 2000);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+#btn-tema {
+    background: #1F2B3D;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+#btn-tema:hover {
+    background: #FF6B00;
+}
+
+
+body.modo-escuro {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.modo-escuro .navbar {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+
+body.modo-escuro .anuncio {
+    background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
+}
+
+body.modo-escuro .lado-esquerdo h1 {
+    color: #e0e0e0;
+}
+
+body.modo-escuro .sessao-produtos {
+    background-color: #121212;
+}
+
+body.modo-escuro .conteudop {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+
+body.modo-escuro .imagem-produto {
+    background-color: #2a2a2a;
+}
+
+body.modo-escuro .info-produto h1,
+body.modo-escuro .info-produto h2 {
+    color: #e0e0e0;
+}
+
+body.modo-escuro .input-container {
+    background: #2a2a2a;
+}
+
+body.modo-escuro .input-container input {
+    color: #e0e0e0;
+}
+
+body.modo-escuro .barra-filtros {
+    background-color: #1e1e1e;
+}
+
+
+.btn-hamburger {
+    display: none;            
+    background: none;
+    border: 2px solid #1F2B3D;
+    border-radius: 8px;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 4px 10px;
+    color: #1F2B3D;
+}
+
+@media (max-width: 900px) {
+    .btn-hamburger {
+        display: block;       
+    }
+
+    .listaCabecalho {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding: 10px 20px;
+        background-color: #EAF4F2;
+    }
+
+    .listaCabecalho.menu-aberto {
+        display: flex;
+    }
+}
+
+
+.barra-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 30px 10px;
+    background-color: #F5F7FA;
+}
+
+.filtros-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.botao-filtro {
+    background-color: #1F2B3D;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-filtro:hover {
+    background-color: #FF6B00;
+    transform: translateY(-2px);
+}
+
+/* Botão de filtro ativo (selecionado) */
+.botao-filtro.filtro-ativo {
+    background-color: #FF6B00;
+    font-weight: bold;
+}
+
+.contador-texto {
+    font-size: 14px;
+    color: #6B7280;
+    margin: 0;
+    padding: 0 10px;
+}
+
+.acoes-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px 10px;
+    gap: 8px;
+}
+
+.btn-favorito {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    padding: 4px;
+}
+
+.btn-favorito:hover {
+    transform: scale(1.3);
+}
+
+.btn-favorito.favoritado {
+    animation: pulsar 0.3s ease;
+}
+
+@keyframes pulsar {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.4); }
+    100% { transform: scale(1); }
+}
+
+.btn-detalhes {
+    flex: 1;
+    background-color: #1F2B3D;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-detalhes:hover {
+    background-color: #FF6B00;
+}
+
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;             
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.modal-caixa {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    width: 320px;
+    max-width: 90%;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    animation: entrarModal 0.3s ease;
+}
+
+@keyframes entrarModal {
+    from { transform: scale(0.8); opacity: 0; }
+    to   { transform: scale(1);   opacity: 1; }
+}
+
+.modal-fechar {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #666;
+}
+
+.modal-fechar:hover {
+    color: #FF6B00;
+}
+
+.modal-img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    background: #f5f5f5;
+}
+
+.modal-caixa h2 {
+    font-size: 22px;
+    color: #1F2B3D;
+    margin-bottom: 8px;
+}
+
+.modal-preco {
+    font-size: 20px;
+    font-weight: bold;
+    color: #FF6B00;
+    margin-bottom: 6px;
+}
+
+.modal-local {
+    font-size: 15px;
+    color: #6B7280;
+    margin-bottom: 20px;
+}
+
+.modal-btn-alugar {
+    width: 100%;
+    padding: 12px;
+    background-color: #FF6B00;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.modal-btn-alugar:hover {
+    background-color: #e55f00;
+}
+
+
+.mensagem {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+}
+
+.mensagem.sucesso {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.mensagem.erro {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
